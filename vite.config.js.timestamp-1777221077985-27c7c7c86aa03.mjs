@@ -1,0 +1,32 @@
+// vite.config.js
+import { defineConfig } from "file:///C:/xampp/htdocs/fake_news_detection_system/node_modules/vite/dist/node/index.js";
+import laravel from "file:///C:/xampp/htdocs/fake_news_detection_system/node_modules/laravel-vite-plugin/dist/index.js";
+import vue from "file:///C:/xampp/htdocs/fake_news_detection_system/node_modules/@vitejs/plugin-vue/dist/index.mjs";
+import path from "path";
+var __vite_injected_original_dirname = "C:\\xampp\\htdocs\\fake_news_detection_system";
+var vite_config_default = defineConfig({
+  plugins: [
+    laravel({
+      input: "resources/js/app.js",
+      refresh: true
+    }),
+    vue({
+      template: {
+        transformAssetUrls: {
+          base: null,
+          includeAbsolute: false
+        }
+      }
+    })
+  ],
+  resolve: {
+    alias: {
+      // هذا السطر يخبر Vite أن أي مسار يبدأ بـ @ يشير إلى مجلد js
+      "@": path.resolve(__vite_injected_original_dirname, "./resources/js")
+    }
+  }
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJDOlxcXFx4YW1wcFxcXFxodGRvY3NcXFxcZmFrZV9uZXdzX2RldGVjdGlvbl9zeXN0ZW1cIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIkM6XFxcXHhhbXBwXFxcXGh0ZG9jc1xcXFxmYWtlX25ld3NfZGV0ZWN0aW9uX3N5c3RlbVxcXFx2aXRlLmNvbmZpZy5qc1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vQzoveGFtcHAvaHRkb2NzL2Zha2VfbmV3c19kZXRlY3Rpb25fc3lzdGVtL3ZpdGUuY29uZmlnLmpzXCI7aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7XG5pbXBvcnQgbGFyYXZlbCBmcm9tICdsYXJhdmVsLXZpdGUtcGx1Z2luJztcbmltcG9ydCB2dWUgZnJvbSAnQHZpdGVqcy9wbHVnaW4tdnVlJztcbmltcG9ydCBwYXRoIGZyb20gJ3BhdGgnOyAvLyBcdTA2MzZcdTA2MzFcdTA2NDhcdTA2MzFcdTA2NEEgXHUwNjQ0XHUwNjQ0XHUwNjJBXHUwNjM5XHUwNjI3XHUwNjQ1XHUwNjQ0IFx1MDY0NVx1MDYzOSBcdTA2NDVcdTA2MzNcdTA2MjdcdTA2MzFcdTA2MjdcdTA2MkEgXHUwNjI3XHUwNjQ0XHUwNjQ1XHUwNjJDXHUwNjQ0XHUwNjJGXHUwNjI3XHUwNjJBXG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG4gICAgcGx1Z2luczogW1xuICAgICAgICBsYXJhdmVsKHtcbiAgICAgICAgICAgIGlucHV0OiAncmVzb3VyY2VzL2pzL2FwcC5qcycsXG4gICAgICAgICAgICByZWZyZXNoOiB0cnVlLFxuICAgICAgICB9KSxcbiAgICAgICAgdnVlKHtcbiAgICAgICAgICAgIHRlbXBsYXRlOiB7XG4gICAgICAgICAgICAgICAgdHJhbnNmb3JtQXNzZXRVcmxzOiB7XG4gICAgICAgICAgICAgICAgICAgIGJhc2U6IG51bGwsXG4gICAgICAgICAgICAgICAgICAgIGluY2x1ZGVBYnNvbHV0ZTogZmFsc2UsXG4gICAgICAgICAgICAgICAgfSxcbiAgICAgICAgICAgIH0sXG4gICAgICAgIH0pLFxuICAgIF0sXG4gICAgcmVzb2x2ZToge1xuICAgICAgICBhbGlhczoge1xuICAgICAgICAgICAgLy8gXHUwNjQ3XHUwNjMwXHUwNjI3IFx1MDYyN1x1MDY0NFx1MDYzM1x1MDYzN1x1MDYzMSBcdTA2NEFcdTA2MkVcdTA2MjhcdTA2MzEgVml0ZSBcdTA2MjNcdTA2NDYgXHUwNjIzXHUwNjRBIFx1MDY0NVx1MDYzM1x1MDYyN1x1MDYzMSBcdTA2NEFcdTA2MjhcdTA2MkZcdTA2MjMgXHUwNjI4XHUwNjQwIEAgXHUwNjRBXHUwNjM0XHUwNjRBXHUwNjMxIFx1MDYyNVx1MDY0NFx1MDY0OSBcdTA2NDVcdTA2MkNcdTA2NDRcdTA2MkYganNcbiAgICAgICAgICAgICdAJzogcGF0aC5yZXNvbHZlKF9fZGlybmFtZSwgJy4vcmVzb3VyY2VzL2pzJyksXG4gICAgICAgIH0sXG4gICAgfSxcbn0pOyJdLAogICJtYXBwaW5ncyI6ICI7QUFBd1QsU0FBUyxvQkFBb0I7QUFDclYsT0FBTyxhQUFhO0FBQ3BCLE9BQU8sU0FBUztBQUNoQixPQUFPLFVBQVU7QUFIakIsSUFBTSxtQ0FBbUM7QUFLekMsSUFBTyxzQkFBUSxhQUFhO0FBQUEsRUFDeEIsU0FBUztBQUFBLElBQ0wsUUFBUTtBQUFBLE1BQ0osT0FBTztBQUFBLE1BQ1AsU0FBUztBQUFBLElBQ2IsQ0FBQztBQUFBLElBQ0QsSUFBSTtBQUFBLE1BQ0EsVUFBVTtBQUFBLFFBQ04sb0JBQW9CO0FBQUEsVUFDaEIsTUFBTTtBQUFBLFVBQ04saUJBQWlCO0FBQUEsUUFDckI7QUFBQSxNQUNKO0FBQUEsSUFDSixDQUFDO0FBQUEsRUFDTDtBQUFBLEVBQ0EsU0FBUztBQUFBLElBQ0wsT0FBTztBQUFBO0FBQUEsTUFFSCxLQUFLLEtBQUssUUFBUSxrQ0FBVyxnQkFBZ0I7QUFBQSxJQUNqRDtBQUFBLEVBQ0o7QUFDSixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=
